@@ -33,6 +33,10 @@ const VIDEOS = [
    Optional: note: "extra line of info", lineup: ["Band 1", "Band 2", ...] */
 const SHOWS = [
   // ---------- 2026 ----------
+  { date: "2026-12-12", title: "We the Bearers of Christmas Chaos", venue: "Parkside Pub", city: "Whitestone, NY", doors: "7PM",
+    price: "Free",
+    lineup: ["POINT BLANK", "POLYABUSE", "RAW NERVE", "HIVEMIND", "iLL RAiSED", "VIPERS IN THE GRASS"],
+    tickets: "", flyer: "images/flyers/2026-12-12.jpg" },
   { date: "2026-12-05", title: "La Armada", venue: "Lucky 13 Saloon", city: "NYC, NY", doors: "7PM",
     price: "$18/$20/$25 (DOS)", note: "*$20 at door with toy donation",
     lineup: ["LA ARMADA", "ISMADA", "FACA", "ENRAGE", "BLEED THE GODS", "iLL RAiSED"],
